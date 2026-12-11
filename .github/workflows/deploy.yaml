@@ -20,5 +20,5 @@ job:
           key: ${{ secrets.SSH_KEY }}
           script: |
             cd /home/ubuntu/github-actions-tut-repo
-            git pull
+            git pull origin main
             docker compose up -d --build
