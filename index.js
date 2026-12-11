@@ -6,7 +6,7 @@ const app = express();
 
 app.get("/", (req, res) => {
   res.json({
-    "msg": "this is from the server."
+    "msg": "this is from the server. UPDATED"
   });
 })
 
