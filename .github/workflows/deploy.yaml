@@ -19,6 +19,6 @@ job:
           username: ${{ secrets.SSH_USERNAME }}
           key: ${{ secrets.SSH_KEY }}
           script: |
-          cd /home/ubuntu/github-actions-tut-repo
-          git pull
-          docker compose up -d --build
+            cd /home/ubuntu/github-actions-tut-repo
+            git pull
+            docker compose up -d --build
